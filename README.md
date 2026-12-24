@@ -1,7 +1,7 @@
 # Muiraquitã Materiais de Construção
 
 Site estático (HTML, CSS e JS). Para ver localmente: `python3 -m http.server`.
-Publicado no Render como Static Site (`render.yaml`).
+Publicação: Static Site no Render (`render.yaml`).
 
 ## Confirmar com o cliente
 - CEP (Instagram: 66060-140 · Google: 66055-170), por isso não aparece no site
